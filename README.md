@@ -1,5 +1,5 @@
 # Datheon_Python_Internship
-Python internship tasks for Datheon : Hangman console game and more, with documented code and README.
+Python internship tasks for Datheon: Hangman console game and more, with documented code and README.
 # Datheon Python Internship
 
 ## Task 1: Hangman Word Guessing Game (Console)
