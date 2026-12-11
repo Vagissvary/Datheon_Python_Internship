@@ -1,0 +1,36 @@
+{
+  "business_name": "TechNest",
+  "intents": {
+    "greeting": {
+      "keywords": ["hello", "hi", "hey", "good morning", "good afternoon", "good evening"],
+      "response": "Hello! How can I help you today?"
+    },
+    "hours": {
+      "keywords": ["hours", "open", "opening", "closing", "close", "timing", "timings"],
+      "response": "We are open Monday to Saturday, 9 AM to 6 PM. We are closed on Sundays.",
+      "details": "Our online store is open 24/7, but our support team replies during working hours (Mon-Sat, 9 AM to 6 PM)."
+    },
+    "shipping": {
+      "keywords": ["shipping", "delivery", "deliver", "ship", "shipped", "dispatch"],
+      "response": "We ship across India. Standard delivery takes 3-5 business days.",
+      "details": "Orders above Rs. 999 get free shipping. Express delivery (1-2 days) is available for an extra fee."
+    },
+    "returns": {
+      "keywords": ["return", "returns", "refund", "refunds", "exchange", "replace"],
+      "response": "You can return a product within 7 days of delivery if it is unused and in original packaging.",
+      "details": "Refunds are processed within 5-7 business days after we receive the returned item."
+    },
+    "payment": {
+      "keywords": ["payment", "payments", "pay", "upi", "card", "cod", "cash on delivery"],
+      "response": "We accept UPI, debit/credit cards, net banking and cash on delivery."
+    },
+    "warranty": {
+      "keywords": ["warranty", "guarantee", "repair"],
+      "response": "All electronics come with a 1-year manufacturer warranty."
+    },
+    "contact": {
+      "keywords": ["contact", "phone", "email", "call", "support", "helpline"],
+      "response": "You can reach us at support@technest.example or call 1800-123-456."
+    }
+  }
+}
